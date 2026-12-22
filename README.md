@@ -41,7 +41,7 @@ The GitHub panel requests the four most recently updated public repositories for
 
 ## Deployment
 
-Run the checks above, then import the repository into Vercel with the Next.js preset, Node 22 and the default output settings. No required environment variables. Before publishing, set `profile.site` to the preferred HTTPS origin or use Vercel’s automatic `VERCEL_PROJECT_PRODUCTION_URL`. Without an origin, canonical URLs are omitted, the sitemap has no entries and social image URLs use localhost. Rebuild after domain changes. Check both case studies, the social preview, résumé, `/robots.txt` and `/sitemap.xml` on preview before promoting.
+Run the checks above, then import the GitHub repository into Netlify. Select `main`, use Node 22 and keep the detected Next.js settings. No manual environment variables are required. The site uses Netlify’s production `URL` or Vercel’s `VERCEL_PROJECT_PRODUCTION_URL` unless `profile.site` overrides it. Without an origin, canonical URLs are omitted, the sitemap has no entries and social image URLs use localhost. Rebuild after domain changes. Check both case studies, the social preview, résumé, `/robots.txt` and `/sitemap.xml` on preview before promoting.
 
 ## Artwork
 
